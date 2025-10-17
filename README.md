@@ -1,2 +1,2 @@
-# NeuraDream
+# neura-dream
 AI video system
